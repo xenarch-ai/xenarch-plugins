@@ -302,7 +302,6 @@ class Xenarch_Discovery {
 			. "\n"
 			. "- Default price: \${$price} per page\n"
 			. "- Full pricing rules: {$site_url}/.well-known/pay.json\n"
-			. "- Maximum price: \$1.00 (protocol limit)\n"
 			. "\n"
 			. "## Links\n"
 			. "\n"
