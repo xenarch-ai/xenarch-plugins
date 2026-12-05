@@ -228,7 +228,6 @@ class Discovery
             . "\n"
             . "- Default price: \${$price} per page\n"
             . "- Full pricing rules: {$siteUrl}/.well-known/pay.json\n"
-            . "- Maximum price: \$1.00 (protocol limit)\n"
             . "\n"
             . "## Links\n"
             . "\n"

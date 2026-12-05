@@ -794,7 +794,6 @@ Then ask the agent to fetch the URL. It will discover the gate, pick a facilitat
 
 - Default price: $${price} per page
 - Full pricing rules: ${siteUrl}/.well-known/pay.json
-- Maximum price: $1.00 (protocol limit)
 
 ## Links
 
