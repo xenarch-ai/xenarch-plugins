@@ -17,7 +17,7 @@ use Xenarch\Component\Xenarch\Administrator\Helper\XenarchHelper;
 use Xenarch\Plugin\System\Xenarch\BotDetect;
 
 $mediaUrl = Uri::root() . 'media/com_xenarch';
-$version  = '2.0.0';
+$version  = '2.0.1';
 
 $params    = XenarchHelper::getAllParams();
 $siteToken = (string) ($params['site_token'] ?? '');

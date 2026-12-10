@@ -4,7 +4,7 @@ Tags: ai bot detection, ai scraping, ai crawlers, paywall, micropayments
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.16.1
+Stable tag: 1.16.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -184,6 +184,9 @@ Xenarch complements Cloudflare's x402 pay-per-crawl tooling. Both use the same x
 7. Terminal showing HTTP 402 response with x-payment headers and JSON gate payload.
 
 == Changelog ==
+
+= 1.16.2 =
+* The instructions shown to AI agents at /.well-known/xenarch.md no longer state a "Maximum price: $1.00". There is no $1 limit: your own price rules set the price.
 
 = 1.16.1 =
 * The Checkout tab, the Features switch and the admin header now name the coins and networks your store actually takes, and show your Tron receiving address on its own row.
