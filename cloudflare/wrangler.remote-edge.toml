@@ -1,0 +1,22 @@
+# Production Worker in front of the REAL remote origin (Hetzner-hosted,
+# Cloudflare-proxied) at remote-edge.xenarch.dev. Uses src/index.js, whose
+# passthrough is fetch(request) → the origin (not bundled assets). This is the
+# real-site model: a Worker route in front of an existing origin.
+name = "xenarch-edge-remote"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+
+[vars]
+XENARCH_API_BASE = "https://api.xenarch.dev"
+# Landing page free for everyone (mirrors the edge sandbox); /dispatch/* gated.
+XENARCH_FREE_PATHS = "/"
+
+# Run the Worker in front of the proxied origin. The A-record (proxied → Hetzner)
+# provides the origin; the Worker's fetch(request) reaches it via Cloudflare.
+[[routes]]
+pattern = "remote-edge.xenarch.dev/*"
+zone_name = "xenarch.dev"
+
+# Secrets (set via `wrangler secret put`, never committed):
+#   XENARCH_SITE_TOKEN            — authenticates the Worker as this site.
+#   XENARCH_BROWSER_PROOF_SECRET  — HMAC key for the browser-proof challenge.
